@@ -1,5 +1,5 @@
 const stats = [
-  { value: "10+", label: "Projects Built" },
+  { value: "21+", label: "Projects Built" },
   { value: "2+", label: "Years Coding" },
   { value: "3", label: "Languages" },
   { value: "UR", label: "University" },

@@ -1,73 +1,140 @@
+const featured = {
+  title: "HealthBridge Connect",
+  description:
+    "AI-powered healthcare platform bridging Rwanda's access gap. Features AI triage, multilingual support (Kinyarwanda/English/French), USSD/SMS for basic phones, and appointment booking.",
+  tags: ["Next.js", "TypeScript", "Prisma", "Claude AI", "Tailwind"],
+  github: "https://github.com/Manzi-ol",
+  link: "https://manzi-olivier-portfolio.vercel.app",
+};
+
 const projects = [
   {
-    title: "HealthBridge Connect",
-    description:
-      "AI-powered healthcare platform bridging Rwanda's access gap. Features AI triage, multilingual support (Kinyarwanda/English/French), USSD/SMS for basic phones, and appointment booking.",
-    tags: ["Next.js", "TypeScript", "Prisma", "AI", "Tailwind"],
-    featured: true,
-    color: "from-accent/20 to-transparent",
-    link: "#",
-    github: "#",
+    title: "Social Media Bot",
+    description: "Instagram & TikTok automation bot using official APIs.",
+    tags: ["JavaScript", "APIs"],
+    github: "https://github.com/Manzi-ol/social-media-bot",
+  },
+  {
+    title: "Crypto Tracker",
+    description: "Real-time crypto price tracker using CoinGecko free API.",
+    tags: ["Python", "API"],
+    github: "https://github.com/Manzi-ol/crypto-tracker",
+  },
+  {
+    title: "URL Shortener",
+    description: "Flask URL shortener with SQLite, click tracking, and stats endpoint.",
+    tags: ["Python", "Flask", "SQLite"],
+    github: "https://github.com/Manzi-ol/url-shortener",
+  },
+  {
+    title: "Weather Dashboard",
+    description: "Terminal weather dashboard using OpenWeatherMap API.",
+    tags: ["Python", "CLI", "API"],
+    github: "https://github.com/Manzi-ol/weather-dashboard",
+  },
+  {
+    title: "Todo REST API",
+    description: "RESTful TODO API built with Flask and SQLite.",
+    tags: ["Python", "Flask", "REST"],
+    github: "https://github.com/Manzi-ol/todo-rest-api",
+  },
+  {
+    title: "News Aggregator",
+    description: "RSS news aggregator — fetch headlines from multiple sources.",
+    tags: ["Python", "RSS"],
+    github: "https://github.com/Manzi-ol/news-aggregator",
+  },
+  {
+    title: "Image Watermarker",
+    description: "Add text or logo watermarks to images using Pillow.",
+    tags: ["Python", "Pillow"],
+    github: "https://github.com/Manzi-ol/image-watermarker",
   },
   {
     title: "Expense Tracker",
-    description:
-      "Track income and expenses with categories, charts, and monthly summaries. Clean UI with local persistence.",
-    tags: ["React", "JavaScript", "CSS"],
-    featured: false,
-    color: "from-blue-500/20 to-transparent",
-    link: "#",
-    github: "#",
+    description: "React expense tracker with RWF currency, category charts & budget tracking.",
+    tags: ["React", "JavaScript"],
+    github: "https://github.com/Manzi-ol/expense-tracker",
   },
   {
     title: "Flashcard App",
-    description:
-      "Study smarter with digital flashcards. Create decks, flip cards, and track your progress session by session.",
-    tags: ["React", "JavaScript", "Local Storage"],
-    featured: false,
-    color: "from-purple-500/20 to-transparent",
-    link: "#",
-    github: "#",
+    description: "React flashcard study app with 3D flip animation & session tracking.",
+    tags: ["React", "JavaScript"],
+    github: "https://github.com/Manzi-ol/flashcard-app",
   },
   {
-    title: "Password Generator",
-    description:
-      "Generate strong, customizable passwords with length control, character sets, and one-click copy.",
-    tags: ["JavaScript", "HTML", "CSS"],
-    featured: false,
-    color: "from-yellow-500/20 to-transparent",
-    link: "#",
-    github: "#",
+    title: "Color Palette Generator",
+    description: "Color palette generator with 5 algorithms, lock swatches & history.",
+    tags: ["JavaScript"],
+    github: "https://github.com/Manzi-ol/color-palette-generator",
+  },
+  {
+    title: "BMI Calculator",
+    description: "React BMI calculator with scale visualization, health tips & history.",
+    tags: ["React", "JavaScript"],
+    github: "https://github.com/Manzi-ol/bmi-calculator",
   },
   {
     title: "Pomodoro Timer",
-    description:
-      "Boost productivity with the Pomodoro technique — customizable work/break intervals with audio alerts.",
+    description: "Vanilla JS Pomodoro timer with SVG ring, auto-advance, and session log.",
+    tags: ["JavaScript", "CSS"],
+    github: "https://github.com/Manzi-ol/pomodoro-timer",
+  },
+  {
+    title: "Number Converter",
+    description: "Live binary, octal, decimal & hex converter with step-by-step explanation.",
+    tags: ["JavaScript"],
+    github: "https://github.com/Manzi-ol/number-converter",
+  },
+  {
+    title: "Markdown Notes",
+    description: "React markdown notes app with live preview & localStorage.",
     tags: ["React", "JavaScript"],
-    featured: false,
-    color: "from-red-500/20 to-transparent",
-    link: "#",
-    github: "#",
+    github: "https://github.com/Manzi-ol/markdown-notes",
+  },
+  {
+    title: "File Organizer",
+    description: "Python file organizer with dry-run, undo & custom rules.",
+    tags: ["Python", "CLI"],
+    github: "https://github.com/Manzi-ol/file-organizer",
+  },
+  {
+    title: "Random Quote Generator",
+    description: "Inspirational quote generator with categories & Twitter share.",
+    tags: ["JavaScript"],
+    github: "https://github.com/Manzi-ol/random-quote-generator",
+  },
+  {
+    title: "Unit Converter",
+    description: "Unit converter for length, weight, temperature & area.",
+    tags: ["JavaScript"],
+    github: "https://github.com/Manzi-ol/unit-converter",
+  },
+  {
+    title: "Calculator App",
+    description: "Sleek React calculator with history and scientific mode.",
+    tags: ["React", "JavaScript"],
+    github: "https://github.com/Manzi-ol/calculator-app",
+  },
+  {
+    title: "Password Generator",
+    description: "Python CLI password generator with custom options and strength rating.",
+    tags: ["Python", "CLI"],
+    github: "https://github.com/Manzi-ol/password-generator",
   },
   {
     title: "Todo CLI",
-    description:
-      "Command-line task manager built in C++. Add, complete, and delete tasks straight from your terminal.",
-    tags: ["C++", "CLI"],
-    featured: false,
-    color: "from-green-500/20 to-transparent",
-    link: "#",
-    github: "#",
+    description: "Python CLI task manager with priorities, due dates & JSON storage.",
+    tags: ["Python", "CLI"],
+    github: "https://github.com/Manzi-ol/todo-cli",
+  },
+  {
+    title: "Umudugudu Manager",
+    description: "Community management system for Rwandan local governance.",
+    tags: ["Web App"],
+    github: "https://github.com/Manzi-ol/umudugudu-manager",
   },
 ];
-
-function ExternalIcon() {
-  return (
-    <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
-    </svg>
-  );
-}
 
 function GithubIcon() {
   return (
@@ -77,73 +144,89 @@ function GithubIcon() {
   );
 }
 
-export default function Projects() {
-  const featured = projects.filter((p) => p.featured);
-  const rest = projects.filter((p) => !p.featured);
+function ExternalIcon() {
+  return (
+    <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+    </svg>
+  );
+}
 
+const tagColors: Record<string, string> = {
+  Python: "text-yellow-400 bg-yellow-400/10 border-yellow-400/20",
+  React: "text-cyan-400 bg-cyan-400/10 border-cyan-400/20",
+  JavaScript: "text-yellow-300 bg-yellow-300/10 border-yellow-300/20",
+  TypeScript: "text-blue-400 bg-blue-400/10 border-blue-400/20",
+  Flask: "text-gray-300 bg-gray-300/10 border-gray-300/20",
+  "Next.js": "text-white bg-white/10 border-white/20",
+  CLI: "text-green-400 bg-green-400/10 border-green-400/20",
+};
+
+function Tag({ label }: { label: string }) {
+  const cls = tagColors[label] ?? "text-gray-400 bg-gray-400/10 border-gray-400/20";
+  return (
+    <span className={`text-xs font-mono px-2 py-0.5 rounded-md border ${cls}`}>
+      {label}
+    </span>
+  );
+}
+
+export default function Projects() {
   return (
     <section id="projects" className="py-24 px-6">
       <div className="max-w-6xl mx-auto">
         <div className="text-center mb-16">
           <p className="section-subheading">My Work</p>
-          <h2 className="section-heading">Featured Projects</h2>
+          <h2 className="section-heading">Projects</h2>
           <p className="text-gray-500 max-w-xl mx-auto">
-            A selection of things I&apos;ve built — from healthcare platforms to everyday tools.
+            {projects.length + 1} projects built across web, CLI, APIs, and automation.
           </p>
         </div>
 
         {/* Featured */}
-        {featured.map((p) => (
-          <div
-            key={p.title}
-            className={`relative card bg-gradient-to-br ${p.color} mb-8 overflow-hidden`}
-          >
-            <div className="absolute top-4 right-4 bg-accent/20 text-accent text-xs font-mono px-3 py-1 rounded-full border border-accent/30">
-              Featured
-            </div>
-            <h3 className="text-2xl font-bold text-white mb-3">{p.title}</h3>
-            <p className="text-gray-400 leading-relaxed mb-5 max-w-2xl">{p.description}</p>
-            <div className="flex flex-wrap gap-2 mb-6">
-              {p.tags.map((t) => (
-                <span key={t} className="bg-gray-800 text-accent text-xs font-mono px-3 py-1 rounded-full">
-                  {t}
-                </span>
-              ))}
-            </div>
-            <div className="flex gap-4">
-              <a href={p.github} className="flex items-center gap-2 text-gray-400 hover:text-white transition-colors text-sm">
-                <GithubIcon /> GitHub
-              </a>
-              <a href={p.link} className="flex items-center gap-2 text-accent hover:text-accent-dark transition-colors text-sm font-medium">
-                <ExternalIcon /> Live Demo
-              </a>
-            </div>
+        <div className="relative card bg-gradient-to-br from-accent/20 to-transparent mb-12 overflow-hidden">
+          <div className="absolute top-4 right-4 bg-accent/20 text-accent text-xs font-mono px-3 py-1 rounded-full border border-accent/30">
+            Featured
           </div>
-        ))}
+          <h3 className="text-2xl font-bold text-white mb-3">{featured.title}</h3>
+          <p className="text-gray-400 leading-relaxed mb-5 max-w-2xl">{featured.description}</p>
+          <div className="flex flex-wrap gap-2 mb-6">
+            {featured.tags.map((t) => <Tag key={t} label={t} />)}
+          </div>
+          <div className="flex gap-4">
+            <a href={featured.github} target="_blank" rel="noopener noreferrer"
+              className="flex items-center gap-2 text-gray-400 hover:text-white transition-colors text-sm">
+              <GithubIcon /> GitHub
+            </a>
+            <a href={featured.link} target="_blank" rel="noopener noreferrer"
+              className="flex items-center gap-2 text-accent hover:text-accent-dark transition-colors text-sm font-medium">
+              <ExternalIcon /> Live Demo
+            </a>
+          </div>
+        </div>
 
         {/* Grid */}
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {rest.map((p) => (
-            <div key={p.title} className={`card bg-gradient-to-br ${p.color}`}>
-              <h3 className="text-lg font-bold text-white mb-2">{p.title}</h3>
-              <p className="text-gray-400 text-sm leading-relaxed mb-4">{p.description}</p>
-              <div className="flex flex-wrap gap-2 mb-4">
-                {p.tags.map((t) => (
-                  <span key={t} className="bg-gray-800/80 text-gray-300 text-xs font-mono px-2 py-1 rounded-md">
-                    {t}
-                  </span>
-                ))}
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+          {projects.map((p) => (
+            <div key={p.title} className="card flex flex-col gap-3">
+              <h3 className="text-white font-semibold">{p.title}</h3>
+              <p className="text-gray-400 text-sm leading-relaxed flex-1">{p.description}</p>
+              <div className="flex flex-wrap gap-1.5">
+                {p.tags.map((t) => <Tag key={t} label={t} />)}
               </div>
-              <div className="flex gap-4 mt-auto">
-                <a href={p.github} className="flex items-center gap-1 text-gray-500 hover:text-white transition-colors text-xs">
-                  <GithubIcon /> Code
-                </a>
-                <a href={p.link} className="flex items-center gap-1 text-gray-500 hover:text-accent transition-colors text-xs">
-                  <ExternalIcon /> Demo
-                </a>
-              </div>
+              <a href={p.github} target="_blank" rel="noopener noreferrer"
+                className="flex items-center gap-2 text-gray-500 hover:text-white transition-colors text-xs mt-1 w-fit">
+                <GithubIcon /> View on GitHub
+              </a>
             </div>
           ))}
+        </div>
+
+        <div className="text-center mt-10">
+          <a href="https://github.com/Manzi-ol" target="_blank" rel="noopener noreferrer"
+            className="btn-outline inline-flex items-center gap-2">
+            <GithubIcon /> See all on GitHub
+          </a>
         </div>
       </div>
     </section>
