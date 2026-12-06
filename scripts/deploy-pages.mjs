@@ -26,11 +26,24 @@ const git = (args) =>
   execSync(`git ${args}`, { cwd: staging, stdio: "inherit" });
 
 git("init -q -b gh-pages");
+git("config core.autocrlf false");
+git("config core.safecrlf false");
 git("add -A");
 git(
   '-c user.name="Manzi Olivier" -c user.email="manzi.dior@gmail.com" commit -q -m "Deploy portfolio"',
 );
 git(`remote add origin ${repo}`);
-git("push -f origin gh-pages");
+
+// GitHub occasionally drops a push mid-transfer (HTTP 408); retry a few times.
+let pushed = false;
+for (let attempt = 1; attempt <= 3 && !pushed; attempt += 1) {
+  try {
+    git("push -f origin gh-pages");
+    pushed = true;
+  } catch (error) {
+    if (attempt === 3) throw error;
+    console.warn(`Push attempt ${attempt} failed, retrying...`);
+  }
+}
 
 console.log(`\nDeployed: https://manzi-ol.github.io${basePath}/`);
