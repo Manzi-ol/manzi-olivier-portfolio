@@ -4,12 +4,13 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "Manzi Olivier — Portfolio",
   description:
-    "Full-stack developer & team leader building impactful software for Rwanda and beyond.",
-  keywords: ["Manzi Olivier", "developer", "Rwanda", "Next.js", "portfolio"],
+    "Full-stack developer & team leader who shipped 100 projects across web, AI, and full-stack platforms for Rwanda and beyond.",
+  keywords: ["Manzi Olivier", "developer", "Rwanda", "Next.js", "portfolio", "100 projects"],
   authors: [{ name: "Manzi Olivier" }],
   openGraph: {
     title: "Manzi Olivier — Portfolio",
-    description: "Full-stack developer & team leader building impactful software.",
+    description:
+      "Full-stack developer & team leader with 100 shipped projects across web, AI, and full-stack platforms.",
     type: "website",
   },
 };

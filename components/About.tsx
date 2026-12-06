@@ -1,7 +1,7 @@
 const stats = [
-  { value: "21+", label: "Projects Built" },
-  { value: "2+", label: "Years Coding" },
-  { value: "3", label: "Languages" },
+  { value: "100/100", label: "Milestones Shipped" },
+  { value: "102", label: "Public Repos" },
+  { value: "5", label: "Build Phases" },
   { value: "UR", label: "University" },
 ];
 
@@ -32,13 +32,15 @@ export default function About() {
                 for basic phones — reaching patients without smartphones.
               </p>
               <p>
-                Outside of big projects, I enjoy building fun tools — expense
-                trackers, flashcard apps, password generators — anything that
-                turns an idea into something people can use.
+                I also just completed a{" "}
+                <span className="text-white font-medium">100-project roadmap</span> in public:
+                {" "}102 repositories across foundations, real-world apps, AI tools, full-stack
+                platforms, and flagship builds. Every project ships with a README, tests, and a
+                local-only fallback so it runs without API keys or network access.
               </p>
             </div>
             <div className="mt-8 flex flex-wrap gap-3">
-              {["Problem Solver", "Team Leader", "Open Source", "Healthcare Tech"].map((tag) => (
+              {["Problem Solver", "Team Leader", "Open Source", "100-Project Roadmap", "Healthcare Tech"].map((tag) => (
                 <span
                   key={tag}
                   className="bg-gray-800 text-gray-300 text-sm px-4 py-1.5 rounded-full border border-gray-700"

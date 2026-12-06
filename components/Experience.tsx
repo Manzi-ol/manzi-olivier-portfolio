@@ -1,5 +1,14 @@
 const experiences = [
   {
+    role: "Independent Builder — 100 Projects Roadmap",
+    org: "GitHub / Open Source",
+    period: "2026",
+    type: "Project",
+    description:
+      "Shipped 100 numbered milestones across 102 public repositories — from HTML/CSS foundations and Python CLIs to AI tools, Django platforms, and Next.js flagship products. Every repository includes a README, tests, and a local-only fallback.",
+    tags: ["Next.js", "Django", "Flask", "Node.js", "AI", "Open Source"],
+  },
+  {
     role: "Team Leader — Dev Squad",
     org: "University of Rwanda",
     period: "2024 – Present",
