@@ -9,7 +9,7 @@ const featured = {
     "AI-powered healthcare platform bridging Rwanda's access gap. Features AI triage, multilingual support (Kinyarwanda/English/French), USSD/SMS for basic phones, and appointment booking.",
   tags: ["Next.js", "TypeScript", "Prisma", "Claude AI", "Tailwind"],
   github: "https://github.com/Manzi-ol/HealthBridge-Connect",
-  link: "https://health-bridge-connect-plum.vercel.app",
+  link: "https://manzi-ol.github.io/HealthBridge-Connect/",
 };
 
 const phaseFilters = [
@@ -28,6 +28,8 @@ const phaseCounts = roadmapProjects.reduce<Record<number, number>>(
   },
   {},
 );
+
+const liveCount = roadmapProjects.filter((project) => project.liveUrl).length;
 
 function GithubIcon() {
   return (
@@ -218,7 +220,7 @@ export default function Projects() {
             Showing {visibleProjects.length} of {filtered.length} repositories
           </p>
           <p className="hidden sm:block text-xs text-gray-600">
-            100 milestones · 2 bonus builds
+            100 milestones · 2 bonus builds · {liveCount} live demos
           </p>
         </div>
 
@@ -252,14 +254,26 @@ export default function Projects() {
                   <span className="text-[11px] text-gray-600 font-mono">
                     P{project.phaseNumber} · {project.phaseLabel}
                   </span>
-                  <a
-                    href={project.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="flex items-center gap-1.5 text-gray-500 hover:text-white transition-colors text-xs"
-                  >
-                    <GithubIcon /> Repo
-                  </a>
+                  <div className="flex items-center gap-3">
+                    {project.liveUrl && (
+                      <a
+                        href={project.liveUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="flex items-center gap-1.5 text-accent hover:text-accent-dark transition-colors text-xs font-medium"
+                      >
+                        <ExternalIcon /> Live
+                      </a>
+                    )}
+                    <a
+                      href={project.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex items-center gap-1.5 text-gray-500 hover:text-white transition-colors text-xs"
+                    >
+                      <GithubIcon /> Repo
+                    </a>
+                  </div>
                 </div>
               </article>
             ))}
