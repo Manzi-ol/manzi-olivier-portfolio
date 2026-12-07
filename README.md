@@ -6,8 +6,10 @@ It presents the completed **100-project roadmap**: 100 numbered milestones acros
 
 ## Live
 
+- **Netlify:** https://manzi-olivier-portfolio.netlify.app
 - **GitHub Pages:** https://manzi-ol.github.io/manzi-olivier-portfolio/
 - **Source:** https://github.com/Manzi-ol/manzi-olivier-portfolio
+- **Deployments:** [DEPLOYMENTS.md](DEPLOYMENTS.md) — every repository and its host
 - **Original Vercel URL:** https://manzi-olivier-portfolio.vercel.app/ (still shows the older 21-project version until that account's 2FA is recovered)
 
 ## Develop
@@ -28,6 +30,15 @@ npm run deploy:pages
 ```
 
 This builds with `NEXT_EXPORT=1` and `NEXT_BASE_PATH=/manzi-olivier-portfolio`, then force-pushes `out/` to the `gh-pages` branch.
+
+Netlify (static export at the root path):
+
+```bash
+NEXT_EXPORT=1 npm run build
+npx netlify deploy --prod --dir=out
+```
+
+The export is deployed as plain static files, so Netlify's Next.js runtime plugin is bypassed.
 
 Vercel (root domain) still works with a normal build:
 
