@@ -49,7 +49,7 @@ Static apps served from GitHub Pages, deployed by GitHub Actions or direct stati
 | unit-converter | HTML/CSS/JS | https://manzi-ol.github.io/unit-converter/ |
 | SalaryRegistration | HTML/CSS/JS | https://manzi-ol.github.io/SalaryRegistration/ |
 
-## Server apps - one click from live (51)
+## Server apps - one click from live (52)
 
 Each repo now ships `render.yaml`, a `Procfile`, and a `Dockerfile`, with `gunicorn` (Python) or a Node start command wired up. Rendering a Blueprint needs a free Render account; no card is required for the free plan.
 
@@ -103,6 +103,7 @@ Each repo now ships `render.yaml`, a `Procfile`, and a `Dockerfile`, with `gunic
 | symptom-checker | Python / Flask | [Deploy to Render](https://render.com/deploy?repo=https://github.com/Manzi-ol/symptom-checker) |
 | todo-rest-api | Python / Flask | [Deploy to Render](https://render.com/deploy?repo=https://github.com/Manzi-ol/todo-rest-api) |
 | transport-tracker | Python / Flask | [Deploy to Render](https://render.com/deploy?repo=https://github.com/Manzi-ol/transport-tracker) |
+| umudugudu-manager | Python / Django | [Deploy to Render](https://render.com/deploy?repo=https://github.com/Manzi-ol/umudugudu-manager) |
 | url-shortener | Python / Flask | [Deploy to Render](https://render.com/deploy?repo=https://github.com/Manzi-ol/url-shortener) |
 | video-meet | Node.js | [Deploy to Render](https://render.com/deploy?repo=https://github.com/Manzi-ol/video-meet) |
 | waste-collection-tracker | Python / Flask | [Deploy to Render](https://render.com/deploy?repo=https://github.com/Manzi-ol/waste-collection-tracker) |
@@ -137,7 +138,7 @@ Python packages are built and attached to `v0.1.0` releases. `publish.yml` in ea
 | `manzi-weather-dashboard` | `pip install manzi-weather-dashboard` | [v0.1.0](https://github.com/Manzi-ol/weather-dashboard/releases/tag/v0.1.0) |
 | `manzi-md2html` | `npm install -g manzi-md2html` | [v0.1.0](https://github.com/Manzi-ol/markdown-to-html/releases/tag/v0.1.0) |
 
-## No web surface (5)
+## No web surface (4)
 
 Profile/README repos, the C++ projects, and a multi-part internship repository that has no single entry point.
 
@@ -147,6 +148,5 @@ Profile/README repos, the C++ projects, and a multi-part internship repository t
 | fullstack-internship-codeva | js-other | Multi-part internship tasks |
 | Manzi-ol | unknown | GitHub profile README |
 | Manzi-ol.github.io | unknown | Empty user-site repo (can host the portfolio at the root URL) |
-| umudugudu-manager | error | Empty repository |
 
 _Total: 111 inspected repositories._

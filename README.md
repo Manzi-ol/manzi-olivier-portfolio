@@ -12,7 +12,7 @@ It presents the completed **100-project roadmap**: 100 numbered milestones acros
 - **Deployments:** [DEPLOYMENTS.md](DEPLOYMENTS.md) — every repository and its host
 - **Original Vercel URL:** https://manzi-olivier-portfolio.vercel.app/ (still shows the older 21-project version until that account's 2FA is recovered)
 
-Across the 111 repositories: **32 live demos**, **51 server apps with one-click Render blueprints**, and **23 installable packages** (PyPI-ready, attached to `v0.1.0` releases).
+Across the 111 repositories: **32 live demos**, **52 server apps with one-click Render blueprints**, and **23 installable packages** (PyPI-ready, attached to `v0.1.0` releases). The newest Django build is [umudugudu-manager](https://github.com/Manzi-ol/umudugudu-manager) — village registry, umuganda attendance and fines, ikimina savings groups, and SMS reminders.
 
 ## Develop
 
